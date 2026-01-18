@@ -5,3 +5,4 @@
 | ID | 名前 | 概要 | ステータス |
 |----|------|------|-----------|
 | [001](./001-environment-setup/001-environment-setup.md) | 環境構築 | 効率的な開発環境を構築し、品質の高いアプリケーションを迅速に開発できるようにする | pending |
+| [002](./002-bookpins-app/002-bookpins-app.md) | BookPins MVP | ローカルMDから聖地情報を読み込み地図表示するMVPを構築する | pending |
